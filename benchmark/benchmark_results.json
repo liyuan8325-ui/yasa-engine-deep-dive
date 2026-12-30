@@ -1,0 +1,462 @@
+{
+  "suite1_precision": {
+    "Bandit 1.9.4": {
+      "tp": 7,
+      "tp_expected": 13,
+      "fp": 5,
+      "tn_expected": 15,
+      "precision": 58.3,
+      "recall": 53.8,
+      "f1": 56.0,
+      "time_ms": 93.9,
+      "peak_rss_mb": 29.9,
+      "per_file": {
+        "01_interproc_cmdi.py": {
+          "tp": "1/1",
+          "fp": "1/1",
+          "detected_lines": [
+            9,
+            15
+          ]
+        },
+        "02_sqli_param_vs_fmt.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            9
+          ]
+        },
+        "03_cmdi_shell_flag.py": {
+          "tp": "2/2",
+          "fp": "2/2",
+          "detected_lines": [
+            2,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "04_ssrf_url_vs_params.py": {
+          "tp": "1/2",
+          "fp": "2/2",
+          "detected_lines": [
+            10,
+            13,
+            20
+          ]
+        },
+        "05_code_exec_vs_decoy.py": {
+          "tp": "1/2",
+          "fp": "0/3",
+          "detected_lines": [
+            13
+          ]
+        },
+        "06_nosql_ldap.py": {
+          "tp": "0/2",
+          "fp": "0/3",
+          "detected_lines": []
+        },
+        "07_streamlit_xss.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "08_langchain_lcel.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            11
+          ]
+        },
+        "09_openwebui_filename_collision.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        }
+      }
+    },
+    "Semgrep OSS 1.190.0": {
+      "tp": 3,
+      "tp_expected": 13,
+      "fp": 3,
+      "tn_expected": 15,
+      "precision": 50.0,
+      "recall": 23.1,
+      "f1": 31.6,
+      "time_ms": 2563.9,
+      "peak_rss_mb": 196.6,
+      "per_file": {
+        "01_interproc_cmdi.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "02_sqli_param_vs_fmt.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "03_cmdi_shell_flag.py": {
+          "tp": "1/2",
+          "fp": "1/2",
+          "detected_lines": [
+            8,
+            11
+          ]
+        },
+        "04_ssrf_url_vs_params.py": {
+          "tp": "1/2",
+          "fp": "2/2",
+          "detected_lines": [
+            10,
+            13,
+            20
+          ]
+        },
+        "05_code_exec_vs_decoy.py": {
+          "tp": "1/2",
+          "fp": "0/3",
+          "detected_lines": [
+            13
+          ]
+        },
+        "06_nosql_ldap.py": {
+          "tp": "0/2",
+          "fp": "0/3",
+          "detected_lines": []
+        },
+        "07_streamlit_xss.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "08_langchain_lcel.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "09_openwebui_filename_collision.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        }
+      }
+    },
+    "YASA Mainline (eb812a9)": {
+      "tp": 6,
+      "tp_expected": 13,
+      "fp": 5,
+      "tn_expected": 15,
+      "precision": 54.5,
+      "recall": 46.2,
+      "f1": 50.0,
+      "time_ms": 1450.5,
+      "peak_rss_mb": 196.5,
+      "per_file": {
+        "01_interproc_cmdi.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            9
+          ]
+        },
+        "02_sqli_param_vs_fmt.py": {
+          "tp": "1/1",
+          "fp": "1/1",
+          "detected_lines": [
+            9,
+            10
+          ]
+        },
+        "03_cmdi_shell_flag.py": {
+          "tp": "2/2",
+          "fp": "2/2",
+          "detected_lines": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "04_ssrf_url_vs_params.py": {
+          "tp": "1/2",
+          "fp": "2/2",
+          "detected_lines": [
+            10,
+            13,
+            20
+          ]
+        },
+        "05_code_exec_vs_decoy.py": {
+          "tp": "1/2",
+          "fp": "0/3",
+          "detected_lines": [
+            13
+          ]
+        },
+        "06_nosql_ldap.py": {
+          "tp": "0/2",
+          "fp": "0/3",
+          "detected_lines": []
+        },
+        "07_streamlit_xss.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "08_langchain_lcel.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "09_openwebui_filename_collision.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        }
+      }
+    },
+    "YASA + PRs (Context-Aware)": {
+      "tp": 12,
+      "tp_expected": 13,
+      "fp": 0,
+      "tn_expected": 15,
+      "precision": 100.0,
+      "recall": 92.3,
+      "f1": 96.0,
+      "time_ms": 9873.6,
+      "peak_rss_mb": 185.0,
+      "per_file": {
+        "01_interproc_cmdi.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            9
+          ]
+        },
+        "02_sqli_param_vs_fmt.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            9
+          ]
+        },
+        "03_cmdi_shell_flag.py": {
+          "tp": "2/2",
+          "fp": "0/2",
+          "detected_lines": [
+            8,
+            9
+          ]
+        },
+        "04_ssrf_url_vs_params.py": {
+          "tp": "2/2",
+          "fp": "0/2",
+          "detected_lines": [
+            10,
+            12
+          ]
+        },
+        "05_code_exec_vs_decoy.py": {
+          "tp": "2/2",
+          "fp": "0/3",
+          "detected_lines": [
+            13,
+            14
+          ]
+        },
+        "06_nosql_ldap.py": {
+          "tp": "2/2",
+          "fp": "0/3",
+          "detected_lines": [
+            12,
+            15
+          ]
+        },
+        "07_streamlit_xss.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            4
+          ]
+        },
+        "08_langchain_lcel.py": {
+          "tp": "0/1",
+          "fp": "0/1",
+          "detected_lines": []
+        },
+        "09_openwebui_filename_collision.py": {
+          "tp": "1/1",
+          "fp": "0/1",
+          "detected_lines": [
+            7
+          ]
+        }
+      }
+    }
+  },
+  "suite2_real_repos": [
+    {
+      "target": "Open WebUI (CVE-2024-6707, 26 files)",
+      "py_files": 26,
+      "bandit": {
+        "findings": 18,
+        "time_ms": 212.5,
+        "rss_mb": 34.7,
+        "timed_out": false,
+        "cve_hit": false
+      },
+      "semgrep": {
+        "findings": 9,
+        "time_ms": 2686.2,
+        "rss_mb": 225.2,
+        "timed_out": false,
+        "cve_hit": false
+      },
+      "yasa_main": {
+        "findings": 30,
+        "time_ms": 7367.0,
+        "rss_mb": 296.9,
+        "timed_out": false,
+        "cve_hit": false
+      },
+      "yasa_fix62": {
+        "findings": 57,
+        "time_ms": 7270.5,
+        "rss_mb": 295.1,
+        "timed_out": false,
+        "cve_hit": true
+      }
+    },
+    {
+      "target": "Ray (CVE-2023-6019, 24 files)",
+      "py_files": 24,
+      "bandit": {
+        "findings": 65,
+        "time_ms": 284.3,
+        "rss_mb": 38.6,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "semgrep": {
+        "findings": 0,
+        "time_ms": 3154.2,
+        "rss_mb": 244.5,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_main": {
+        "findings": 1,
+        "time_ms": 9446.7,
+        "rss_mb": 348.9,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_fix62": {
+        "findings": 3,
+        "time_ms": 9395.3,
+        "rss_mb": 343.7,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      }
+    },
+    {
+      "target": "LangChain streamlit-agent (14 files)",
+      "py_files": 13,
+      "bandit": {
+        "findings": 3,
+        "time_ms": 121.9,
+        "rss_mb": 31.3,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "semgrep": {
+        "findings": 2,
+        "time_ms": 2469.0,
+        "rss_mb": 218.2,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_main": {
+        "findings": 0,
+        "time_ms": 4813.6,
+        "rss_mb": 239.6,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_fix62": {
+        "findings": 4,
+        "time_ms": 4528.0,
+        "rss_mb": 236.9,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      }
+    },
+    {
+      "target": "LangChain chat-langchain/src (12 files)",
+      "py_files": 26,
+      "bandit": {
+        "findings": 9,
+        "time_ms": 271.4,
+        "rss_mb": 38.2,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "semgrep": {
+        "findings": 1,
+        "time_ms": 3121.7,
+        "rss_mb": 242.6,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_main": {
+        "findings": 26,
+        "time_ms": 18468.0,
+        "rss_mb": 397.1,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_fix62": {
+        "findings": 34,
+        "time_ms": 19576.0,
+        "rss_mb": 398.5,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      }
+    },
+    {
+      "target": "Kohya_ss (CVE-2024-32022, 42 files, 45s cap)",
+      "py_files": 42,
+      "bandit": {
+        "findings": 42,
+        "time_ms": 472.5,
+        "rss_mb": 45.1,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "semgrep": {
+        "findings": 18,
+        "time_ms": 3783.8,
+        "rss_mb": 307.9,
+        "timed_out": false,
+        "cve_hit": "N/A"
+      },
+      "yasa_main": {
+        "findings": 0,
+        "time_ms": 45001.8,
+        "rss_mb": 0.0,
+        "timed_out": true,
+        "cve_hit": "N/A"
+      },
+      "yasa_fix62": {
+        "findings": 0,
+        "time_ms": 45002.6,
+        "rss_mb": 0.0,
+        "timed_out": true,
+        "cve_hit": "N/A"
+      }
+    }
+  ]
+}

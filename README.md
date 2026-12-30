@@ -9,6 +9,9 @@
 2. [YASA Python 静态分析扩展实践：Streamlit/LangChain 框架建模与上下文感知专项 Checker 设计](./articles/02_yasa_python_ai_framework_and_precision_checkers.md)
    - 涵盖：YASA Python 三层扩展点剖析、Streamlit `session_state` 键级隔离与回调建模（PR `#436`）、LangChain LCEL 管道运算符建模及 3 个官方仓库（65 文件 / 9,883 LoC）实测（PR `#484`）、SQLi/CMDi/SSRF 上下文感知专项 Checker 设计（PR `#487`、`#488`、`#489`）以及 `uast4py` 点分模块导入解析细节。
 
+3. [YASA vs Semgrep OSS vs Bandit：Python 跨过程污点检测精度、误报率与性能量化对比评测](./articles/03_yasa_vs_semgrep_vs_bandit_python_benchmark.md)（对应 Issue `#60`）
+   - 涵盖：9 场景 28 标注点（13 TP + 15 TN）精度与误报控制矩阵、5 个真实开源 Python 仓库（Open WebUI / Ray / LangChain / Kohya_ss）端到端耗时与峰值 RSS 实测，附完整复现脚本 [run_python_sast_benchmark.py](./benchmark/run_python_sast_benchmark.py) 与原始 JSON 结果 [benchmark_results.json](./benchmark/benchmark_results.json)。
+
 ## 关联上游 PR
 
 | 类别 | 编号 | 简述 |
@@ -21,4 +24,6 @@
 | 专项 Checker（`#63`） | `#487` | 新增参数化查询感知 Python SQL 注入检查器（CWE-89） |
 | 专项 Checker（`#63`） | `#488` | 新增子进程与 Shell 标志/解释器感知 Python 命令注入检查器（CWE-78） |
 | 专项 Checker（`#63`） | `#489` | 新增 URL 参数位与主机校验感知 Python SSRF 检查器（CWE-918） |
+| 专项 Checker（`#63`） | `#503` | 新增动态代码执行与导入注入 Python 检查器（CWE-94/95） |
+| 专项 Checker（`#63`） | `#504` | 新增 NoSQL（PyMongo/Motor）与 LDAP（ldap3/python-ldap）注入 Python 检查器（CWE-943/90） |
 | 功能增强 | `#494` | 在 `PythonAnalyzer` 中接入单入口时间预算与超时锁存机制 |
